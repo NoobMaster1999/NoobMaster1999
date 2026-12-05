@@ -1,11 +1,13 @@
-##👋 Hello, I'm Soumen Basak – a skilled Business Analyst with expertise in Qlik Sense, SAS, SQL, and Python, Machine Learning.
+<p align="center"><img src="https://prettygit.com/api/card?type=scene&username=NoobMaster1999&theme=graphite&scene=isometric&v=12" alt="Hero scene" width="100%" /></p>
 
--🎓 I hold a Bachelor's in Metallurgical Materials Engineering from NIT Durgapur, complemented by a minor in Computer Science. Outside work, my interest spans Financial Markets, Data Reporting, and Financial Analysis.
+<p align="center"><img src="https://prettygit.com/api/card?type=about&username=NoobMaster1999&theme=skin-isometric&x=Soumen_0412&v=12" alt="About" width="100%" /></p>
 
--💼 At HSBC, I've led impactful projects, optimizing dashboards and reducing data processing time by 30%. I spearheaded the migration of data models to GCP, resulting in a consolidated, unified dashboard.
+<p align="center"><a href="https://github.com/NoobMaster1999?tab=overview"><img src="https://prettygit.com/api/card?type=stats&username=NoobMaster1999&theme=skin-isometric&v=12" alt="GitHub stats" width="100%" /></a></p>
 
--🚀 Bringing to the table technical prowess in Qlik Sense, SQL, and GCP Big Query, SAS, Power Bi, Altreyx coupled with soft skills in Project Leadership and Event Management.
+<p align="center"><a href="https://github.com/NoobMaster1999?tab=repositories&amp;sort=stargazers"><img src="https://prettygit.com/api/card?type=languages&username=NoobMaster1999&theme=skin-isometric&v=12" alt="Top languages" width="100%" /></a></p>
 
--🎯 Currently, my focus is on advancing in the industry of Financial Markets and Data Reporting, Market Security Services. Open to collaboration opportunities that align with these goals.
+<p align="center"><a href="https://github.com/NoobMaster1999?tab=overview"><img src="https://prettygit.com/api/card?type=activity&username=NoobMaster1999&theme=skin-isometric&v=12" alt="Contribution activity" width="100%" /></a></p>
 
--📧 Feel free to reach out for discussions or collaborations via email at soumenbasak0412@gmail.com or connect on LinkedIn. Let's explore synergies!
+<p align="center"><a href="https://github.com/NoobMaster1999?tab=repositories"><img src="https://prettygit.com/api/card?type=projects&username=NoobMaster1999&theme=skin-isometric&count=4&v=12" alt="Projects" width="100%" /></a></p>
+
+<p align="right"><sub>Made with <a href="https://prettygit.com">PrettyGit</a></sub></p>
